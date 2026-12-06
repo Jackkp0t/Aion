@@ -1,0 +1,64 @@
+.aion-mark { display: inline-block; flex: none; vertical-align: middle; }
+
+.aion-portfolio {
+  width: min(100%, 800px);
+  margin-inline: auto;
+  padding: clamp(24px, 6vw, 64px) clamp(16px, 5vw, 42px) 24px;
+}
+.aion-intro {
+  padding-inline-start: clamp(16px, 4vw, 34px);
+  border-inline-start: 3px solid var(--accent);
+}
+.aion-intro h1 {
+  margin: 12px 0 0;
+  color: var(--fg-strong);
+  font: 650 clamp(54px, 12vw, 108px)/0.96 var(--font-display);
+  letter-spacing: -0.075em;
+}
+.aion-intro h2 {
+  margin: 12px 0;
+  color: var(--fg-strong);
+  font-size: clamp(20px, 4vw, 28px);
+}
+.aion-intro > p:not(.aion-byline), .aion-welcome p {
+  max-width: 44em;
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+.aion-byline { display: flex; align-items: center; gap: 8px; margin: 0; color: var(--muted); font-size: 13px; }
+.aion-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+.aion-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 7px;
+  background: var(--bg);
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.aion-button:hover, .aion-button:focus-visible { background: var(--accent-soft); }
+.aion-primary { background: var(--accent); color: var(--accent-on); }
+.aion-primary:hover, .aion-primary:focus-visible { background: var(--accent-hover); }
+.aion-cases { margin-block: clamp(25px, 5vw, 56px) 22px; }
+.aion-cases h2 { margin: 0 0 8px; color: var(--fg-strong); font-size: 16px; }
+.aion-cases ol { margin: 0; padding-inline-start: 28px; border-block: 1px solid var(--border); }
+.aion-cases li { color: var(--accent); padding-inline-start: 6px; }
+.aion-cases li + li { border-block-start: 1px solid var(--border); }
+.aion-cases a { display: block; padding: 10px 0; color: inherit; font-weight: 600; text-decoration: none; }
+.aion-cases a:hover { text-decoration: underline; }
+.aion-cases a span { display: block; color: var(--muted); font-weight: 400; }
+.aion-welcome {
+  width: min(440px, calc(100% - 32px));
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  color: var(--fg-strong);
+}
+.aion-welcome::backdrop { background: var(--overlay); }
+.aion-welcome h2 { margin: 10px 0 6px; font-size: 22px; }
+:is(.aion-button, .aion-cases a):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
